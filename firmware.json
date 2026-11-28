@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "fm1",
+  "name": "fm-1",
+  "author": "Pierre-Emmanuel Lévesque",
+  "license": "MPL-2.0",
+  "tagline": "a bare FM-1 firmware",
+  "description": "A bare FM-1 firmware: the keys play a sine.",
+  "tags": ["synth"],
+  "source": "https://github.com/pelevesque/fm-1",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "screen-reader"]
+  }
+}
